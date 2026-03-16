@@ -1,0 +1,36 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Entity Framework
+*.dbmdl
+
+# Node modules (si algún día agregas frontend)
+node_modules/
+
+# Publish
+publish/
+
+# Temporary
+*.tmp
+*.temp
